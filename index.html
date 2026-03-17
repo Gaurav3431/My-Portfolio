@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="greeting">Hello, I'm</p>
+        <h1 class="name">GAURAV KUMAR</h1>
+        <h2 class="role">Full Stack Developer</h2>
+        <p class="tagline">I build beautiful and functional websites</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>Hi! I am a passionate Full Stack Developer who loves building
+               modern web applications. I enjoy solving problems and learning
+               new technologies every day.</p>
+            <p>I am currently learning React, Node.js, and building real-world
+               projects to become job-ready.</p>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" id="projects-count">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" id="skills-count">0</span>
+              <span class="stat-label">Skills</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" id="months-count">0</span>
+              <span class="stat-label">Months Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <h3>HTML</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="90"></div>
+            </div>
+            <span class="skill-percent">90%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <h3>CSS</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="80"></div>
+            </div>
+            <span class="skill-percent">80%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="70"></div>
+            </div>
+            <span class="skill-percent">70%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">⚛️</div>
+            <h3>React</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="60"></div>
+            </div>
+            <span class="skill-percent">60%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🟢</div>
+            <h3>Node.js</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="50"></div>
+            </div>
+            <span class="skill-percent">50%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🐙</div>
+            <h3>Git</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="75"></div>
+            </div>
+            <span class="skill-percent">75%</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+
+          <div class="project-card">
+            <div class="project-icon">💼</div>
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio built with HTML, CSS and JavaScript</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <a href="#" class="btn btn-small">View Project</a>
+          </div>
+
+          <div class="project-card">
+            <div class="project-icon">📝</div>
+            <h3>Coming Soon</h3>
+            <p>Next project is in progress — stay tuned!</p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+            </div>
+            <a href="#" class="btn btn-small">Coming Soon</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-content">
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <span>gkp638625s@email.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">💼</span>
+              <span>linkedin.com/in/Gaurav kumar</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🐙</span>
+              <span><github class="com">
+              <aurav3431>https://github.com/Gaurav3431/Gaurav3431</span>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <input
+              type="text"
+              id="userName"
+              placeholder="Your Name"
+              required
+            />
+            <input
+              type="email"
+              id="userEmail"
+              placeholder="Your Email"
+              required
+            />
+            <textarea
+              id="userMessage"
+              placeholder="Your Message"
+              rows="5"
+              required
+            ></textarea>
+            <button type="submit" class="btn btn-primary">
+              Send Message
+            </button>
+            <p class="form-status" id="formStatus"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>Made with ❤️ by GAURAV KUMAR</p>
+      <p class="footer-sub">© 2025 All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
